@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# esempio delle variabili d'ambiente, senza valori veri
+!.env.example
+
+# editor e sistema
+.idea
+Thumbs.db
