@@ -21,12 +21,11 @@ const inter = Inter({
 });
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
-  console.log("RootLayout rendered");
   return (
     <html lang="en" className={`${pixelifySans.variable} ${inter.variable}`}>
       <body>
         <Header />
-        {children}
+        <main>{children}</main>
         <Footer />
       </body>
     </html>

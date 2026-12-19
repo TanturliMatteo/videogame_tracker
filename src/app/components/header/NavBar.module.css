@@ -1,0 +1,15 @@
+.nav {
+  flex: 1;
+}
+
+.ul {
+  display: flex;
+  justify-content: space-around;
+  list-style-type: none;
+  gap: var(--space-md);
+  font-size: var(--text-xl);
+}
+
+.active {
+  color: var(--color-accent);
+}
